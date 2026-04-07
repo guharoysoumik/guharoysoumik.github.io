@@ -1,0 +1,176 @@
+sidebar:
+  position: middle
+  about: True
+  education: True
+
+  name: Soumik Guha Roy
+  tagline: I want to find Nothing
+  avatar: profile.jpeg
+
+  email: guharoysoumik@email.com
+  phone: +91 9874329813
+  timezone: Asia/Kolkata
+  citizenship:
+  website: https://guharoysoumik.github.io
+  linkedin: soumik-guha-roy-12205370
+  xing:
+  github: guharoysoumik
+  telegram:
+  gitlab:
+  bitbucket:
+  bluesky:
+  twitter:
+  stack-overflow:
+  codewars:
+  goodreads:
+  mastodon:
+  hackerrank:
+  leetcode:
+  pdf:
+
+  languages:
+    title: Languages
+    info:
+    - idiom: Bengali
+      level: Native
+
+    - idiom: English
+      level: Professional
+
+    - idiom: Hindi
+      level: Professional
+
+  interests:
+    title: Interests
+    info:
+    - item: Cricket
+      link:
+
+    - item: Table Tennis
+      link:
+
+    - item: Farming
+      link:
+
+
+career-profile:
+  title: Career Profile
+  summary: |
+    I will be a Verification Engineer.
+
+    I am a Senior Research Fellow at the Indian Statistical Institute,
+    Kolkata.
+
+education:
+  title: Education
+  info:
+  - degree: M. Tech. in Computer Science and Engineering
+    university: University of Calcutta
+    time: 2011 - 2013
+
+  - degree: M. Sc. in Computer and Information Science 
+    university: University of Calcutta
+    time: 2009 - 2011
+
+  - degree: B. Sc.(Hons.) in Computer Science
+    university: University of Calcutta
+    time: 2006 - 2009
+
+
+
+experiences:
+  title: Experiences
+  info:
+  - role: Research Assistant
+    time: 2025 - Present
+    company: Indian Statistical Institute, Kolkata
+    division: Computer and Communication Sciences Division
+    Unit: Electronics and Communication Sciences Unit
+    Supervisor: Prof. Sumana Ghosh
+    details: |
+      Working on research involving the application of hypergraph-theoretic methods
+      in the domain of telecommunications.
+
+
+certifications:
+  title: Certifications
+  list:
+  - name: Machine Learning Specialization
+    start: 2023
+    end: 2023
+    organization: Coursera
+    credentialid: BQN33LPSU7HD
+    credentialurl: www.coursera.org/account/accomplishments/specialization/BQN33LPSU7HD
+    credentialname: Coursera
+    details: |
+      Completed a specialization covering core machine learning concepts and techniques.
+
+
+projects:
+  title: Projects
+  intro: >
+    A selection of projects I have worked on this.
+  assignments:
+  - title: Conflict Mitigation in CRAN 
+    link: "#conflictmitigation"
+    tagline: "Applying hypergraph-theoretic methods to address and mitigate conflicts in CRAN packages."
+
+# publications:
+#   title: Publications
+#   intro: |
+#     Here are some of my publications. For a complete list, please visit my [Google Scholar profile](https://scholar.google.com/citations?user=example).
+#   papers:
+#   - title: The Art of Computer Programming
+#     link: "#"
+#     authors: Donald E. Knuth
+#     conference: Addison-Wesley, 1968
+#   - title: A New Approach to Machine Learning
+#     link: "#"
+#     authors: Jane Doe, John Smith
+#     conference: International Conference on Machine Learning, 2020
+
+
+# recommendations:
+#   title: Recommendations
+#   list:
+#   - person: Sumana Ghosh
+#     email: sumana@isical.ac.in
+#     phone:
+#     role: Professor at Indian Statistical Institute, Kolkata
+#     recommendation: |
+#       Samik is a diligent and inquisitive student. He has a strong foundation in mathematics
+#       and a keen interest in computer science. I have no doubt that he will excel in his future endeavors.
+#   - person: Partha Pratim Mohanta
+#     email: partha.p.mohanta@gmail.com
+#     phone:
+#     role: Associate Scientist (A) at Indian Statistical Institute, Kolkata
+#     recommendation: |
+#       Samik is a highly motivated and talented individual. He has a strong work ethic and is
+#       always willing to go the extra mile to achieve his goals.
+
+
+skills:
+  title: Skills &amp; Proficiency
+
+  toolset:
+  - name: SPSS
+    level: 100%
+
+  - name: SAS (Statistical Analysis System)
+    level: 100%
+
+  - name: Matlab
+    level: 98%
+
+  - name: R
+    level: 98%
+
+  - name: Python
+    level: 95%
+
+  - name: SQL
+    level: 76%
+
+
+footer: >
+  Designed with <i class="fas fa-heart"></i> by <a href="https://guharoysoumik.github.io" target="_blank" rel="nofollow">Samik Acharya</a>
